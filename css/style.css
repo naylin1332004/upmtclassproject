@@ -1,0 +1,94 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+
+  /* hue saturation lightness alpha  */
+:root{
+    --primary-color:rgb(235, 234, 242);
+    --secondary-color:hsl(330,87%,17%);
+    --fruit-color:tomato;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;  
+
+    padding:0;
+    margin:0;
+}
+
+/* <!-- start Header Section  --> */
+header{
+    height: 100vh;
+    /* background:url(./../assets/image/cover.jpg); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    position: relative;
+}
+
+/* <!-- Start nav Bar  --> */
+.navbar{
+    background: linear-gradient(rgba(71, 178, 250, 0.6),var(--primary-color));
+    
+    padding:10px 15px;
+   
+    color: black;
+
+    transition: 0.7s;
+
+
+}
+
+.navmenus{
+    background: linear-gradient(rgba(0,0,0,0.6),var(--primary-color));
+    padding: 3px 10px;
+}
+
+.menuitems{
+    color: black;
+    font-size: 18px;
+    letter-spacing: 1px;
+
+    transition: color .5s;
+}
+
+.menuitems:hover{
+    font-weight: 39%;  
+    color: rgb(8, 70, 243);
+}
+
+.lines1,.lines2,.lines3{
+    width: 25px;
+    height: 3px;
+    margin: 6px;
+
+}
+
+.crossxs .lines1{
+    transform: rotate(-45deg) translate(-6px,6px);
+}
+
+.crossxs .lines2{
+    opacity: 0;
+}
+
+.crossxs .lines3{
+    transform: rotate(45deg) translate(-6px,-6px);
+}
+
+
+
+/* <!-- End nav Bar  --> */
+
+
+
+/* <!-- End Header Section  --> */
